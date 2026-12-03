@@ -1,0 +1,568 @@
+{
+  "version": "sizhong-pixel-1.0.0",
+  "rendererHash": "861cc564c58433bd74c9f787a1ad8bacdf63781286ae11b7cadc9418d4d5a933",
+  "author": "Hyper Dimension · 北京四中版",
+  "license": "Apache-2.0",
+  "provenance": "基于原作八向步态绘制。四中校服配色、胸章与校园道具为程序像素绘制。校服参考 https://edu.people.com.cn/n/2015/0101/c1053-26310429.html 。",
+  "files": [
+    {
+      "path": "visitor-campus.png",
+      "width": 192,
+      "height": 1536,
+      "bytes": 25044,
+      "sha256": "9130abb5bb7e50534969479754d0c57ec6d586d9d5c3a2d9cf2233d586ffe977",
+      "preset": "campus",
+      "purpose": "eight-direction wardrobe sprite receipt"
+    },
+    {
+      "path": "visitor-library.png",
+      "width": 192,
+      "height": 1536,
+      "bytes": 26551,
+      "sha256": "e80566033c804a76d2d7cb2bf07c2e903c71b8f3e4b21dbd1c3de85c4f96bebc",
+      "preset": "library",
+      "purpose": "eight-direction wardrobe sprite receipt"
+    },
+    {
+      "path": "visitor-sports.png",
+      "width": 192,
+      "height": 1536,
+      "bytes": 27615,
+      "sha256": "1fabc6170a8b8964e51c2b3ba5e8ee8ad1e4dfb44b7e87051329f2d88cabd206",
+      "preset": "sports",
+      "purpose": "eight-direction wardrobe sprite receipt"
+    },
+    {
+      "path": "visitor-creative.png",
+      "width": 192,
+      "height": 1536,
+      "bytes": 26548,
+      "sha256": "ec44e49d0887825f83d996315034ba7b41e1576de8b028a50c41f5427739f051",
+      "preset": "creative",
+      "purpose": "eight-direction wardrobe sprite receipt"
+    },
+    {
+      "path": "parts.png",
+      "width": 512,
+      "height": 384,
+      "bytes": 12607,
+      "sha256": "b54c002a509ac7f35a88ad694149ca9d7973fc26cb9fef3e9be91df7acabb52d",
+      "parts": [
+        {
+          "id": "body-regular",
+          "slot": "body",
+          "label": "标准体型",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "body-slim",
+          "slot": "body",
+          "label": "纤细体型",
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "body-athletic",
+          "slot": "body",
+          "label": "运动体型",
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "hair-short",
+          "slot": "hair",
+          "label": "清爽短发",
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "hair-sidepart",
+          "slot": "hair",
+          "label": "侧分短发",
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "hair-bob",
+          "slot": "hair",
+          "label": "齐耳短发",
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "hair-ponytail",
+          "slot": "hair",
+          "label": "马尾",
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "hair-curly",
+          "slot": "hair",
+          "label": "蓬松卷发",
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "top-tee",
+          "slot": "top",
+          "label": "校园短袖",
+          "rect": [
+            0,
+            64,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "top-varsity",
+          "slot": "top",
+          "label": "学院夹克",
+          "rect": [
+            64,
+            64,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "top-hoodie",
+          "slot": "top",
+          "label": "连帽卫衣",
+          "rect": [
+            128,
+            64,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "bottom-trousers",
+          "slot": "bottom",
+          "label": "直筒长裤",
+          "rect": [
+            192,
+            64,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "bottom-skirt",
+          "slot": "bottom",
+          "label": "百褶裙",
+          "rect": [
+            256,
+            64,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "bottom-shorts",
+          "slot": "bottom",
+          "label": "休闲短裤",
+          "rect": [
+            320,
+            64,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "shoes-sneakers",
+          "slot": "shoes",
+          "label": "低帮运动鞋",
+          "rect": [
+            384,
+            64,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "shoes-high",
+          "slot": "shoes",
+          "label": "高帮运动鞋",
+          "rect": [
+            448,
+            64,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "shoes-loafers",
+          "slot": "shoes",
+          "label": "乐福鞋",
+          "rect": [
+            0,
+            128,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "glasses-none",
+          "slot": "glasses",
+          "label": "不戴眼镜",
+          "rect": [
+            64,
+            128,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "glasses-round",
+          "slot": "glasses",
+          "label": "圆框眼镜",
+          "rect": [
+            128,
+            128,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "glasses-square",
+          "slot": "glasses",
+          "label": "方框眼镜",
+          "rect": [
+            192,
+            128,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-none",
+          "slot": "accessory",
+          "label": "不加配饰",
+          "rect": [
+            256,
+            128,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-satchel",
+          "slot": "accessory",
+          "label": "校园挎包",
+          "rect": [
+            320,
+            128,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-scarf",
+          "slot": "accessory",
+          "label": "围巾",
+          "rect": [
+            384,
+            128,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-cap",
+          "slot": "accessory",
+          "label": "棒球帽",
+          "rect": [
+            448,
+            128,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "hair-braids",
+          "slot": "hair",
+          "label": "双辫",
+          "rect": [
+            0,
+            192,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "hair-bun",
+          "slot": "hair",
+          "label": "高丸子头",
+          "rect": [
+            64,
+            192,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "hair-long",
+          "slot": "hair",
+          "label": "披肩长发",
+          "rect": [
+            128,
+            192,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "top-polo",
+          "slot": "top",
+          "label": "翻领短袖",
+          "rect": [
+            192,
+            192,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "top-cardigan",
+          "slot": "top",
+          "label": "开衫",
+          "rect": [
+            256,
+            192,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "top-vest",
+          "slot": "top",
+          "label": "衬衫针织背心",
+          "rect": [
+            320,
+            192,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "bottom-jeans",
+          "slot": "bottom",
+          "label": "牛仔长裤",
+          "rect": [
+            384,
+            192,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "bottom-cargo",
+          "slot": "bottom",
+          "label": "工装长裤",
+          "rect": [
+            448,
+            192,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "bottom-culottes",
+          "slot": "bottom",
+          "label": "宽腿裙裤",
+          "rect": [
+            0,
+            256,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "shoes-boots",
+          "slot": "shoes",
+          "label": "圆头短靴",
+          "rect": [
+            64,
+            256,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "glasses-oval",
+          "slot": "glasses",
+          "label": "椭圆金属眼镜",
+          "rect": [
+            128,
+            256,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-headphones",
+          "slot": "accessory",
+          "label": "头戴耳机",
+          "rect": [
+            192,
+            256,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-backpack",
+          "slot": "accessory",
+          "label": "校园双肩包",
+          "rect": [
+            256,
+            256,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-bow",
+          "slot": "accessory",
+          "label": "发侧蝴蝶结",
+          "rect": [
+            320,
+            256,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-fieldbook",
+          "slot": "accessory",
+          "label": "观察手帐",
+          "collection": "sizhong",
+          "rect": [
+            384,
+            256,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-camera",
+          "slot": "accessory",
+          "label": "摄影社相机",
+          "collection": "sizhong",
+          "rect": [
+            448,
+            256,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-sketchboard",
+          "slot": "accessory",
+          "label": "写生画夹",
+          "collection": "sizhong",
+          "rect": [
+            0,
+            320,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-basketball",
+          "slot": "accessory",
+          "label": "橘色篮球",
+          "collection": "sizhong",
+          "rect": [
+            64,
+            320,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-guideflag",
+          "slot": "accessory",
+          "label": "校园导览旗",
+          "collection": "sizhong",
+          "rect": [
+            128,
+            320,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "accessory-cards",
+          "slot": "accessory",
+          "label": "桥牌",
+          "collection": "sizhong",
+          "rect": [
+            192,
+            320,
+            64,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "path": "eight-view-board.png",
+      "width": 1152,
+      "height": 768,
+      "bytes": 32757,
+      "sha256": "7a44ad91d29ce30e5abbe076c5bfa51eb7f958f1ed5acf37168bd3fb6c6a1d8e",
+      "purpose": "四套四中校服的八向外观"
+    },
+    {
+      "path": "classmates.png",
+      "width": 288,
+      "height": 64,
+      "bytes": 4358,
+      "sha256": "64b182b0e0e092d1a37c3e91e4a90a5beae18d75d89e82fd9ed6cb11350d23ec",
+      "purpose": "六位校园角色",
+      "people": [
+        "maya",
+        "leo",
+        "jordan",
+        "sam",
+        "aiko",
+        "alex"
+      ]
+    }
+  ]
+}

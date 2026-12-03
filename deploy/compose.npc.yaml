@@ -1,0 +1,9 @@
+services:
+  base:
+    environment:
+      SIZHONG_NPC_PROVIDER: deepseek
+      SIZHONG_NPC_KEY_FILE: /run/secrets/sizhong_npc_key
+    secrets: [sizhong_npc_key]
+secrets:
+  sizhong_npc_key:
+    file: ${SIZHONG_NPC_KEY_PATH:?Set the path to this campus private NPC key}

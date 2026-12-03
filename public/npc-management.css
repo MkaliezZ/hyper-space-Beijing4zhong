@@ -1,0 +1,55 @@
+.npc-management-page {
+  margin: 0;
+  color: #353c47;
+  background: #f7f1df;
+  font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+.npc-management-page [hidden] { display: none !important; }
+.management-width { box-sizing: border-box; width: min(1080px, 100%); margin: auto; padding: 0 24px; }
+.management-header { border-bottom: 3px solid #8e9d7c; background: #fbf6e7; }
+.management-header > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-block: 17px; }
+.management-header .campus-name { font-weight: 700; text-decoration: none; }
+.npc-management-page main { padding-block: 28px 44px; }
+.management-title { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.npc-management-page h1, .npc-management-page h2, .npc-management-page h3 { margin: 0; color: #4f624c; }
+.npc-management-page h1 { font-size: 32px; }
+.npc-management-page h2 { font-size: 22px; }
+.npc-management-page h3 { font-size: 16px; margin-top: 24px; }
+.npc-management-page a { color: #625282; text-underline-offset: 4px; }
+.npc-management-page #status { min-height: 25px; margin: 8px 0 16px; }
+.management-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+.management-panel { min-width: 0; padding: 20px; border: 1px solid #a9b59a; background: #fbf7ec; }
+.management-roster { margin-top: 18px; }
+.npc-management-page fieldset { display: grid; min-inline-size: 0; gap: 12px; margin: 14px 0 0; border: 0; padding: 0; }
+.npc-management-page label { display: grid; gap: 5px; font-weight: 600; }
+.location-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.npc-management-page input, .npc-management-page textarea, .npc-management-page select, .npc-management-page button {
+  min-width: 0;
+  border: 1px solid #9baa90;
+  padding: 8px 10px;
+  border-radius: 0;
+  color: inherit;
+  background: #fffdf5;
+  font: inherit;
+}
+.npc-management-page input, .npc-management-page select, .npc-management-page button { min-height: 44px; }
+.npc-management-page textarea { resize: vertical; }
+.npc-management-page button { cursor: pointer; justify-self: start; font-weight: 600; }
+.npc-management-page button:disabled { opacity: .6; cursor: default; }
+.npc-management-page .management-primary { background: #53674d; color: #fffdf5; border-color: #53674d; }
+.management-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 8px 0 0; }
+#agent-handoff { margin-top: 14px; }
+#agent-instructions { font-family: Consolas, "Microsoft YaHei", monospace; font-size: 15px; font-weight: 400; }
+.management-list { margin: 10px 0 0; padding: 0; list-style: none; }
+.management-list li { display: flex; min-width: 0; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid #d9dcc8; padding: 9px 0; }
+.management-list li:last-child { border-bottom: 0; }
+.management-list li > :first-child { overflow-wrap: anywhere; }
+.management-list li button { flex-shrink: 0; }
+.management-list li small { display: block; }
+@media (max-width: 720px) {
+  .management-grid { grid-template-columns: minmax(0,1fr); }
+  .npc-management-page main { padding-block-start: 20px; }
+  .management-panel { padding: 16px; }
+  .location-fields { grid-template-columns: minmax(0,1fr); }
+}

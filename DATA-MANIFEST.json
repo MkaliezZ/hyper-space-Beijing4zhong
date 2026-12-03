@@ -1,0 +1,42 @@
+{
+  "format": "sizhong.data-manifest/v1",
+  "version": "1.0.0",
+  "geometryHash": "b0d774b1e1e8380009e503b4857803735aff959edca0145537ff7d9872c018d2",
+  "files": [
+    {
+      "path": "data/campus.json",
+      "bytes": 449561,
+      "sha256": "28a0707c49e028b65851ef400dfec37cec6f442f854e3c5c671d9e9664250ae9"
+    },
+    {
+      "path": "data/reception.json",
+      "bytes": 8728,
+      "sha256": "cb0e3ea83a7b17bc0d04191d8450eaa6fa4a3bd631a348316b0eea83127101c0"
+    },
+    {
+      "path": "data/space.json",
+      "bytes": 308,
+      "sha256": "fe608c6236e5528b9e10b38b7c6e01108fbd6c56be64611a0ecaeac3d5d622d3"
+    },
+    {
+      "path": "data/sizhong-design.mjs",
+      "bytes": 7551,
+      "sha256": "e31b6ae0756b52fa76fd29dc04cc7cdb8bd52925a8a0e1c3302e966c90abcb23"
+    },
+    {
+      "path": "public/place-copy.js",
+      "bytes": 2534,
+      "sha256": "a1ee4caf3007ea5bee45d839fe9d1f547cee98a61e8ae2b464746cd55f8eeba3"
+    },
+    {
+      "path": "public/sizhong-architecture.js",
+      "bytes": 8431,
+      "sha256": "726a9a198c8eb14fba8876f5dba416c0ac1dec681315e4e17e00d19f3a8e8f28"
+    },
+    {
+      "path": "public/campus-landscape-data.js",
+      "bytes": 31922,
+      "sha256": "817879075a35f7edbfeb70b4e7462332f81b002c2a5414af0543303800f092dc"
+    }
+  ]
+}

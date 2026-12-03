@@ -1,0 +1,12 @@
+{
+  "format": "hyper-dimension.git-source-origin/v1",
+  "applicationVersion": "1.0.0",
+  "repository": "https://github.com/MkaliezZ/Hyper-Dimension-Haidian",
+  "sourceRef": "v1.1.2",
+  "sourceCommit": "e7171d69114146d9e0f33a79d2030da24a5ad89c",
+  "parentCommit": "665297ab983fb702c034a25f33688f0be91a98c1",
+  "schoolId": "sizhong",
+  "spaceId": "sizhong-beijing",
+  "sceneId": "sizhong-outdoors",
+  "baseCoreVersion": "0.2.1"
+}

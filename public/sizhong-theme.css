@@ -1,0 +1,49 @@
+:root {
+  --ink: #273748;
+  --muted: #606759;
+  --purple: #263d56;
+  --purple-dark: #172d44;
+  --accent: #923f37;
+  --paper: #faf5e7;
+  --line: #c9c8b4;
+  --soft: #e7e6dc;
+}
+.topbar { gap: 20px; border-bottom-color: #384953; }
+.brand-symbol, .map-tag, .primary-button, .chat-launch { background: var(--purple); }
+.school-switch { gap: 9px; }
+.school-switch strong { font-size: 16px; }
+.school-switch small { font-size: 10px; letter-spacing: 1.35px; }
+.school-gate-mark { width: 48px; height: 38px; object-fit: contain; image-rendering: pixelated; }
+.intro .eyebrow { color: #8e4539; font-size: 11px; }
+.intro h1 { font-size: 27px; }
+.rail-button.active, .place-row.selected { color: #253b50; background: #e1e5db; }
+.sidebar .filter.active, .map-label.selected { background: var(--purple); border-color: var(--purple); color: white; }
+.map-title { border-color: #c5c5ae; }
+.art-views button.active { background: var(--accent); border-color: var(--accent); color: white; }
+.intro h1 span { line-height: 1.6; }
+.sidebar-foot span:last-child { font-size: 11px; }
+.place-card > .sizhong-portrait, .gallery-card > .sizhong-portrait {
+  display: block;
+  width: 100%;
+  height: 126px;
+  object-fit: contain;
+  background: #eee9d9;
+  image-rendering: pixelated;
+  margin: 0 0 8px;
+  padding: 8px;
+}
+.place-card > .sizhong-portrait { max-width: none; }
+.place-photo-subject { display: block; font-weight: 600; }
+.place-photo img { object-position: center 48%; }
+@media (max-width: 760px) {
+  .topbar { gap: 5px; }
+  .school-gate-mark { width: 31px; height: 25px; }
+  .school-switch { min-width: 0; gap: 4px; }
+  .school-switch strong { font-size: 12px; }
+  .school-switch small { font-size: 8px; letter-spacing: .35px; }
+}
+
+.chat-launch, .chat-launch:hover, .chat-launch > span { color: #fff8df; }
+.chat-launch small { color: #f0e9d5; }
+.chat-launch:hover { background: #354d65; }
+.map-tag:empty { display: none; }

@@ -1,0 +1,17 @@
+{
+  "name": "hyper-dimension-sizhong",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node scripts/prepare-sizhong-data.mjs && node scripts/export-sizhong-scene.mjs && node scripts/export-sizhong-avatars.mjs && node scripts/verify-sizhong.mjs",
+    "verify": "node scripts/verify-sizhong.mjs",
+    "test": "node --test tests/a2a-workbench.test.mjs tests/browser-session-refresh.test.mjs tests/campus-identity.test.mjs tests/environment-adapter.test.mjs tests/forum-bridge.test.mjs tests/service-request.test.mjs tests/visitor-access.test.mjs tests/school-config.test.mjs tests/smooth-walking.test.mjs tests/sizhong-campus-catalog.test.mjs tests/sizhong-campus-services.test.mjs tests/sizhong-campus-world.test.mjs tests/sizhong-protocol.test.mjs tests/sizhong-avatar.test.mjs tests/sizhong-visitor.test.mjs tests/sizhong-npcs.test.mjs tests/sizhong-npc-permissions.test.mjs tests/sizhong-model-policy.test.mjs tests/sizhong-detailed-avatar.test.mjs tests/sizhong-scene.test.mjs",
+    "start:campus": "node scripts/serve-campus.mjs"
+  }
+}

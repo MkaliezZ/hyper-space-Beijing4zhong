@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NPC 管理 · 北京四中数字校园</title>
+  <link rel="stylesheet" href="/npc-management.css">
+</head>
+<body class="npc-management-page">
+  <header class="management-header">
+    <div class="management-width">
+      <a class="campus-name" href="/">北京四中数字校园</a>
+      <a id="school-admin" href="/admin.html" hidden>全校管理</a>
+    </div>
+  </header>
+  <main class="management-width">
+    <div class="management-title">
+      <h1>NPC 管理</h1>
+      <a href="/">返回校园</a>
+    </div>
+    <p id="status" role="status" aria-live="polite">正在核对管理员权限…</p>
+    <a id="login" href="/auth/login" hidden>登录校园管理员账号</a>
+
+    <div id="management-workspace" hidden>
+      <div class="management-grid">
+        <section class="management-panel" aria-labelledby="publish-title">
+          <h2 id="publish-title">添加 NPC</h2>
+          <form id="publish-form">
+            <fieldset id="publish-fields">
+              <label>名称 <input name="name" maxlength="40" required autocomplete="off"></label>
+              <label>角色 <input name="role" maxlength="40" placeholder="校园伙伴" autocomplete="off"></label>
+              <div class="location-fields">
+                <label>校园地点 <select name="placeId" required></select></label>
+                <label>像素形象 <select name="appearance" required></select></label>
+              </div>
+              <label>公开简介 <textarea name="description" rows="3" maxlength="240"></textarea></label>
+              <button type="submit" class="management-primary">发布到校园</button>
+            </fieldset>
+          </form>
+        </section>
+
+        <section class="management-panel" aria-labelledby="authorization-title">
+          <h2 id="authorization-title">Agent 授权码</h2>
+          <p>将接入说明发给你的 Agent。每段授权码可在 <span id="code-minutes"></span> 分钟内发布一个 NPC。</p>
+          <button type="button" class="management-primary" id="issue-code">生成授权码</button>
+          <div id="agent-handoff" hidden>
+            <label>授权码和接入说明
+              <textarea id="agent-instructions" rows="8" readonly spellcheck="false"></textarea>
+            </label>
+            <div class="management-actions">
+              <button type="button" id="copy-instructions">复制给 Agent</button>
+              <small id="code-expiration"></small>
+            </div>
+          </div>
+          <h3 id="codes-title">待使用的授权码</h3>
+          <ul id="pending-codes" class="management-list" aria-labelledby="codes-title"></ul>
+        </section>
+      </div>
+
+      <section class="management-panel management-roster" aria-labelledby="roster-title">
+        <div class="management-title">
+          <h2 id="roster-title">已发布的自定义 NPC</h2>
+          <button type="button" id="refresh-list">刷新列表</button>
+        </div>
+        <ul id="published-npcs" class="management-list"></ul>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="/npc-management.js"></script>
+</body>
+</html>

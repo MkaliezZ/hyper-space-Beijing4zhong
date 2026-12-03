@@ -1,0 +1,4286 @@
+{
+  "format": "uw.metric-depth-scene/v1",
+  "version": "sizhong-1.0.0",
+  "materialLanguage": "sizhong-pixel-architecture-1",
+  "geometryHash": "b0d774b1e1e8380009e503b4857803735aff959edca0145537ff7d9872c018d2",
+  "pixelsPerMetre": 4,
+  "tileSize": 512,
+  "left": -216,
+  "top": -151,
+  "width": 1729,
+  "height": 1087,
+  "depthCodec": {
+    "range": [
+      -512,
+      511.984375
+    ],
+    "stepsPerMetre": 64,
+    "channels": "UW depth/owner codec retained"
+  },
+  "projection": {
+    "ground": [
+      0.78,
+      0.39
+    ],
+    "height": 0.9553009996854394,
+    "sourceScale": 1,
+    "groundMapScale": 1
+  },
+  "lighting": "shared warm daylight",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "color": "sizhong-color-0-0-v1.png",
+      "depth": "sizhong-depth-0-0-v1.png",
+      "owners": [
+        0,
+        2,
+        24,
+        26,
+        28,
+        30
+      ],
+      "colorSha256": "3553d577a4f64753509b372c4d7d1ce10ef1b9c1163fed3e8d38872010af25db",
+      "depthSha256": "bd218fc249d37d1455a24baf8253cdc8a3d3c4c4807f10b64aebff0571277837",
+      "bytes": 5870
+    },
+    {
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "color": "sizhong-color-512-0-v1.png",
+      "depth": "sizhong-depth-512-0-v1.png",
+      "owners": [
+        0,
+        2,
+        4,
+        6,
+        10,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        61,
+        63,
+        65,
+        118,
+        119,
+        120,
+        121,
+        122,
+        144,
+        146,
+        148,
+        149,
+        177
+      ],
+      "colorSha256": "7a79ab7e78498db133c695c9064ef6294c2c3e57105f31c225fc8ed3b1a9b102",
+      "depthSha256": "0a4f1c1e8e732f09f5e5f95fccc4d97d06dba0e817b941321ab0eb102d73aaa1",
+      "bytes": 81501
+    },
+    {
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "color": "sizhong-color-1024-0-v1.png",
+      "depth": "sizhong-depth-1024-0-v1.png",
+      "owners": [
+        0,
+        67,
+        69,
+        71,
+        73,
+        75,
+        77,
+        79,
+        81,
+        83,
+        85,
+        87,
+        89,
+        91,
+        93,
+        167,
+        178,
+        182
+      ],
+      "colorSha256": "8e4986c7e9226c377f49f5d3fdc5c3d4ead8505ed737b2da771a9984289264ec",
+      "depthSha256": "07ecccb8f32de1cabd2a2d113db517cce3ce124e4116e767e13f8f53e9826c00",
+      "bytes": 8038
+    },
+    {
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "color": "sizhong-color-0-512-v1.png",
+      "depth": "sizhong-depth-0-512-v1.png",
+      "owners": [
+        0,
+        2,
+        3,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78,
+        126
+      ],
+      "colorSha256": "84417d038addfe1e0051228677692e82b63de87f39f2b318f95b9804e27e624a",
+      "depthSha256": "260ae0ab2880830d0f63b166d8428bfc80d8af57b214d837c42173e90d2ca536",
+      "bytes": 58467
+    },
+    {
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "color": "sizhong-color-512-512-v1.png",
+      "depth": "sizhong-depth-512-512-v1.png",
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        78,
+        80,
+        82,
+        84,
+        86,
+        88,
+        90,
+        92,
+        94,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        121,
+        122,
+        123,
+        124,
+        127,
+        129,
+        131,
+        133,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        158,
+        159,
+        160,
+        161,
+        162,
+        164,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
+      "colorSha256": "1bacf2b3b21b182dcee953c89eb640715b488f854730cbb9212afffb199d2387",
+      "depthSha256": "8c72842283a489a1489b1c2c3fe83c480a83d3dce4a79c4b35089e5c27edee23",
+      "bytes": 130103
+    },
+    {
+      "x": 1024,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "color": "sizhong-color-1024-512-v1.png",
+      "depth": "sizhong-depth-1024-512-v1.png",
+      "owners": [
+        0,
+        1,
+        9,
+        11,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        91,
+        93,
+        95,
+        124,
+        125,
+        162,
+        163,
+        165,
+        166,
+        167,
+        168,
+        175,
+        176,
+        178,
+        179,
+        180,
+        181
+      ],
+      "colorSha256": "3e57962f6ed0cbcb80bb9fa8fe8220fa2dba26bde72923fd1acbc9dfd2bf9278",
+      "depthSha256": "d2c2de1b426c0461a6598bed364b926c740209c1bc77d6c1893fc56f4b8970ec",
+      "bytes": 62772
+    }
+  ],
+  "portraits": [
+    {
+      "placeId": "main-gate",
+      "path": "portrait-main-gate-v1.png",
+      "width": 226,
+      "height": 152,
+      "bytes": 9652,
+      "sha256": "ca867a69938e3a44f22a89a51f1ee460f92f200582a4b700ea4c684b7da61012"
+    },
+    {
+      "placeId": "honeycomb-classrooms",
+      "path": "portrait-honeycomb-classrooms-v1.png",
+      "width": 436,
+      "height": 298,
+      "bytes": 47760,
+      "sha256": "1960c8f31c378a44a2604025ca68cc347c317cd8badb1112ca490bd9d858d183"
+    },
+    {
+      "placeId": "teaching-wing",
+      "path": "portrait-teaching-wing-v1.png",
+      "width": 321,
+      "height": 253,
+      "bytes": 36211,
+      "sha256": "2b957e0b268f5e4506442ac006582df6d359411ddf2e33d308fab59a0ae3b79a"
+    },
+    {
+      "placeId": "laboratory",
+      "path": "portrait-laboratory-v1.png",
+      "width": 255,
+      "height": 236,
+      "bytes": 28782,
+      "sha256": "c27a09106bfbafc611181d90986cf1e0ab2a74f315d0aa54d06016332c5fdbfa"
+    },
+    {
+      "placeId": "library",
+      "path": "portrait-library-v1.png",
+      "width": 261,
+      "height": 225,
+      "bytes": 27782,
+      "sha256": "f33f0971f90b18f60c57f4efc8dc36fd0a35735ce8ab090c1c414d91922dfe09"
+    },
+    {
+      "placeId": "assembly-hall",
+      "path": "portrait-assembly-hall-v1.png",
+      "width": 310,
+      "height": 226,
+      "bytes": 28764,
+      "sha256": "0f1d96cf853bee0d73dca3c4c6f0aef4d7264e344afd779a88405194c2f17fe5"
+    },
+    {
+      "placeId": "historic-office",
+      "path": "portrait-historic-office-v1.png",
+      "width": 206,
+      "height": 141,
+      "bytes": 9934,
+      "sha256": "ecfc0a48577259e9af4f9371a5a04f89fe9acc06e7f4f437f65503816025dc6f"
+    },
+    {
+      "placeId": "art-building",
+      "path": "portrait-art-building-v1.png",
+      "width": 254,
+      "height": 181,
+      "bytes": 18794,
+      "sha256": "721986832ed2274c188b548fca047e8516ac11b8f9df2d4c8de09777738d9e8b"
+    },
+    {
+      "placeId": "dining-hall",
+      "path": "portrait-dining-hall-v1.png",
+      "width": 240,
+      "height": 180,
+      "bytes": 16858,
+      "sha256": "5ea744d09f00c5b6f2e815ebb697feb9549922d9ca1a9b3b90ad8a57c406ce8f"
+    },
+    {
+      "placeId": "gymnasium",
+      "path": "portrait-gymnasium-v1.png",
+      "width": 379,
+      "height": 264,
+      "bytes": 37495,
+      "sha256": "73a7177434331ac25144a68b628d2ed89924234bbb0c5c640b0a01da79b94bc0"
+    },
+    {
+      "placeId": "swimming-hall",
+      "path": "portrait-swimming-hall-v1.png",
+      "width": 320,
+      "height": 218,
+      "bytes": 25150,
+      "sha256": "45f2d9507b517749dc9219c7b96f4eb286c592044c104970456ed5b7450f29b2"
+    },
+    {
+      "placeId": "teaching-court",
+      "path": "portrait-teaching-court-v1.png",
+      "width": 320,
+      "height": 192,
+      "bytes": 13635,
+      "sha256": "5131c492f49046a9d2404a5ef10ea0c446f82b1314665071c86a14ed9df75cd6"
+    },
+    {
+      "placeId": "reading-garden",
+      "path": "portrait-reading-garden-v1.png",
+      "width": 320,
+      "height": 192,
+      "bytes": 13745,
+      "sha256": "723ffeec26f96925c3636797bfb919337a17707a20db4834e2818aaa31a91312"
+    },
+    {
+      "placeId": "athletics-field",
+      "path": "portrait-athletics-field-v1.png",
+      "width": 320,
+      "height": 192,
+      "bytes": 14158,
+      "sha256": "210ad6a21e8776f522b01741600f2705281bcf17ef44a19fc66c501de5f99450"
+    },
+    {
+      "placeId": "basketball-courts",
+      "path": "portrait-basketball-courts-v1.png",
+      "width": 320,
+      "height": 192,
+      "bytes": 17982,
+      "sha256": "0b2df28f12961a4b9e8cab58bb6891445f313587248a8b6ff6f134347a631e4d"
+    }
+  ],
+  "objects": [
+    {
+      "owner": 1,
+      "id": "main-gate",
+      "placeId": "main-gate",
+      "kind": "building",
+      "name": "四中老校门",
+      "code": "B01",
+      "bounds": [
+        20.684088927924197,
+        23.861607240465187,
+        54.19591107207581,
+        45.09936523473332
+      ],
+      "groundRings": [
+        [
+          [
+            -41.68236835487436,
+            69.23445554337724
+          ],
+          [
+            -16.567631645125637,
+            83.73445554337724
+          ],
+          [
+            -18.317631645125637,
+            86.76554445662276
+          ],
+          [
+            -43.43236835487436,
+            72.26554445662276
+          ]
+        ]
+      ],
+      "sourceHeight": 16.75,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "gate",
+        "window": "regular",
+        "floors": 1,
+        "roof": 0,
+        "height": 16.75,
+        "wallHeight": 16.75
+      },
+      "architectureKind": "gate",
+      "appearanceConfidence": "documented-feature",
+      "architectureSources": [
+        "gate-gallery"
+      ],
+      "footprintArea": 101.5,
+      "triangulationDeviation": 8.91257308584274e-14,
+      "meshVertices": 5490,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-main-gate-v1.png"
+    },
+    {
+      "owner": 2,
+      "id": "honeycomb-classrooms",
+      "placeId": "honeycomb-classrooms",
+      "kind": "building",
+      "name": "六角教室",
+      "code": "B02",
+      "bounds": [
+        -137.24880000000002,
+        -37.824716846272466,
+        -68.69616,
+        7.771919999999999
+      ],
+      "groundRings": [
+        [
+          [
+            -91,
+            -87.5
+          ],
+          [
+            -17,
+            -87.5
+          ],
+          [
+            -17,
+            -64.5
+          ],
+          [
+            -91,
+            -64.5
+          ]
+        ]
+      ],
+      "sourceHeight": 13.07,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "honeycomb",
+        "window": "regular",
+        "floors": 3,
+        "roof": 0,
+        "height": 13.07,
+        "wallHeight": 13.07
+      },
+      "architectureKind": "honeycomb",
+      "appearanceConfidence": "documented-feature",
+      "architectureSources": [
+        "hex-classroom"
+      ],
+      "footprintArea": 1702,
+      "triangulationDeviation": 8.362883972288685e-16,
+      "meshVertices": 1230,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-honeycomb-classrooms-v1.png"
+    },
+    {
+      "owner": 3,
+      "id": "teaching-wing",
+      "placeId": "teaching-wing",
+      "kind": "building",
+      "name": "庭院教学楼",
+      "code": "B03",
+      "bounds": [
+        -122.85000000000001,
+        -6.350274195533238,
+        -73.515,
+        31.785
+      ],
+      "groundRings": [
+        [
+          [
+            -107,
+            -50.5
+          ],
+          [
+            -69,
+            -50.5
+          ],
+          [
+            -69,
+            -25.5
+          ],
+          [
+            -107,
+            -25.5
+          ]
+        ]
+      ],
+      "sourceHeight": 14.2,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "court-wing",
+        "window": "regular",
+        "floors": 4,
+        "roof": 0,
+        "height": 14.2,
+        "wallHeight": 14.2
+      },
+      "architectureKind": "court-wing",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "campus-architecture"
+      ],
+      "footprintArea": 950,
+      "triangulationDeviation": 4.452022153885329e-15,
+      "meshVertices": 420,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-teaching-wing-v1.png"
+    },
+    {
+      "owner": 4,
+      "id": "laboratory",
+      "placeId": "laboratory",
+      "kind": "building",
+      "name": "科技实验楼",
+      "code": "B04",
+      "bounds": [
+        -73.9128,
+        -54.92264509525014,
+        -35.46582000000001,
+        -19.648200000000003
+      ],
+      "groundRings": [
+        [
+          [
+            -13.5,
+            -85
+          ],
+          [
+            19.5,
+            -85
+          ],
+          [
+            19.5,
+            -63
+          ],
+          [
+            -13.5,
+            -63
+          ]
+        ]
+      ],
+      "sourceHeight": 17.3,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "laboratory",
+        "window": "regular",
+        "floors": 4,
+        "roof": 0,
+        "height": 17.3,
+        "wallHeight": 17.3
+      },
+      "architectureKind": "laboratory",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "campus-architecture"
+      ],
+      "footprintArea": 726,
+      "triangulationDeviation": 1.302679806467631e-14,
+      "meshVertices": 390,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-laboratory-v1.png"
+    },
+    {
+      "owner": 5,
+      "id": "library",
+      "placeId": "library",
+      "kind": "building",
+      "name": "图书馆",
+      "code": "B05",
+      "bounds": [
+        -78.70200000000001,
+        13.890327803837643,
+        -39.312,
+        47.229
+      ],
+      "groundRings": [
+        [
+          [
+            -105.5,
+            -1
+          ],
+          [
+            -66.5,
+            -1
+          ],
+          [
+            -66.5,
+            19
+          ],
+          [
+            -105.5,
+            19
+          ]
+        ]
+      ],
+      "sourceHeight": 12.2,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "library",
+        "window": "regular",
+        "floors": 3,
+        "roof": 0,
+        "height": 12.2,
+        "wallHeight": 12.2
+      },
+      "architectureKind": "library",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "library-official"
+      ],
+      "footprintArea": 780,
+      "triangulationDeviation": 2.3722714201392295e-15,
+      "meshVertices": 426,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-library-v1.png"
+    },
+    {
+      "owner": 6,
+      "id": "assembly-hall",
+      "placeId": "assembly-hall",
+      "kind": "building",
+      "name": "礼堂",
+      "code": "B06",
+      "bounds": [
+        -41.215199999999996,
+        -28.79167019679148,
+        6.318000000000001,
+        4.719
+      ],
+      "groundRings": [
+        [
+          [
+            -21,
+            -34
+          ],
+          [
+            17,
+            -34
+          ],
+          [
+            17,
+            -10
+          ],
+          [
+            -21,
+            -10
+          ]
+        ]
+      ],
+      "sourceHeight": 13.2,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "auditorium",
+        "window": "regular",
+        "floors": 2,
+        "roof": 0,
+        "height": 13.2,
+        "wallHeight": 13.2
+      },
+      "architectureKind": "auditorium",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "campus-architecture"
+      ],
+      "footprintArea": 912,
+      "triangulationDeviation": 5.187570203279933e-16,
+      "meshVertices": 342,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-assembly-hall-v1.png"
+    },
+    {
+      "owner": 7,
+      "id": "historic-office",
+      "placeId": "historic-office",
+      "kind": "building",
+      "name": "老校长室",
+      "code": "B07",
+      "bounds": [
+        4.071599999999999,
+        -6.984310877835823,
+        34.3122,
+        12.4761
+      ],
+      "groundRings": [
+        [
+          [
+            -6,
+            12.5
+          ],
+          [
+            18,
+            12.5
+          ],
+          [
+            18,
+            23.5
+          ],
+          [
+            -6,
+            23.5
+          ]
+        ]
+      ],
+      "sourceHeight": 6.88,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "historic-house",
+        "window": "regular",
+        "floors": 1,
+        "roof": 0,
+        "height": 6.88,
+        "wallHeight": 6.88
+      },
+      "architectureKind": "historic-house",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "historic-office"
+      ],
+      "footprintArea": 264,
+      "triangulationDeviation": 5.451431798804797e-15,
+      "meshVertices": 1152,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-historic-office-v1.png"
+    },
+    {
+      "owner": 8,
+      "id": "art-building",
+      "placeId": "art-building",
+      "kind": "building",
+      "name": "艺术活动室",
+      "code": "B08",
+      "bounds": [
+        -40.8018,
+        37.84453565294115,
+        -2.6130000000000067,
+        63.882000000000005
+      ],
+      "groundRings": [
+        [
+          [
+            -101,
+            47.5
+          ],
+          [
+            -67,
+            47.5
+          ],
+          [
+            -67,
+            64.5
+          ],
+          [
+            -101,
+            64.5
+          ]
+        ]
+      ],
+      "sourceHeight": 9.350000000000001,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "art-studio",
+        "window": "regular",
+        "floors": 2,
+        "roof": 0,
+        "height": 9.350000000000001,
+        "wallHeight": 9.350000000000001
+      },
+      "architectureKind": "art-studio",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "school-official"
+      ],
+      "footprintArea": 578,
+      "triangulationDeviation": 3.7044020841423785e-15,
+      "meshVertices": 300,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-art-building-v1.png"
+    },
+    {
+      "owner": 9,
+      "id": "dining-hall",
+      "placeId": "dining-hall",
+      "kind": "building",
+      "name": "学生食堂",
+      "code": "B09",
+      "bounds": [
+        51.246,
+        7.374681302736679,
+        87.1884,
+        33.2592
+      ],
+      "groundRings": [
+        [
+          [
+            -1,
+            67
+          ],
+          [
+            29,
+            67
+          ],
+          [
+            29,
+            85
+          ],
+          [
+            -1,
+            85
+          ]
+        ]
+      ],
+      "sourceHeight": 10.1,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "dining",
+        "window": "regular",
+        "floors": 2,
+        "roof": 0,
+        "height": 10.1,
+        "wallHeight": 10.1
+      },
+      "architectureKind": "dining",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "campus-architecture"
+      ],
+      "footprintArea": 540,
+      "triangulationDeviation": 1.0543428533952078e-15,
+      "meshVertices": 270,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-dining-hall-v1.png"
+    },
+    {
+      "owner": 10,
+      "id": "gymnasium",
+      "placeId": "gymnasium",
+      "kind": "building",
+      "name": "体育馆",
+      "code": "B10",
+      "bounds": [
+        -29.717999999999996,
+        -84.83837119647691,
+        29.327999999999996,
+        -44.85
+      ],
+      "groundRings": [
+        [
+          [
+            50,
+            -88.5
+          ],
+          [
+            102,
+            -88.5
+          ],
+          [
+            102,
+            -63.5
+          ],
+          [
+            50,
+            -63.5
+          ]
+        ]
+      ],
+      "sourceHeight": 15,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "gym",
+        "window": "regular",
+        "floors": 1,
+        "roof": 0,
+        "height": 15,
+        "wallHeight": 15
+      },
+      "architectureKind": "gym",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "campus-architecture"
+      ],
+      "footprintArea": 1300,
+      "triangulationDeviation": 5.0608456962970745e-15,
+      "meshVertices": 372,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-gymnasium-v1.png"
+    },
+    {
+      "owner": 11,
+      "id": "swimming-hall",
+      "placeId": "swimming-hall",
+      "kind": "building",
+      "name": "游泳馆",
+      "code": "B11",
+      "bounds": [
+        102.336,
+        -20.625468197420602,
+        151.63199999999998,
+        11.622
+      ],
+      "groundRings": [
+        [
+          [
+            60,
+            71
+          ],
+          [
+            104,
+            71
+          ],
+          [
+            104,
+            91
+          ],
+          [
+            60,
+            91
+          ]
+        ]
+      ],
+      "sourceHeight": 10.4,
+      "heightStatus": "artistic estimate",
+      "profile": {
+        "family": "school",
+        "architectureKind": "pool",
+        "window": "regular",
+        "floors": 1,
+        "roof": 0,
+        "height": 10.4,
+        "wallHeight": 10.4
+      },
+      "architectureKind": "pool",
+      "appearanceConfidence": "illustrated-school-facility",
+      "architectureSources": [
+        "campus-architecture"
+      ],
+      "footprintArea": 880,
+      "triangulationDeviation": 1.1815144021083294e-14,
+      "meshVertices": 492,
+      "sourceScale": 1,
+      "materialLanguage": "sizhong-pixel-architecture-1",
+      "portrait": "portrait-swimming-hall-v1.png"
+    },
+    {
+      "owner": 12,
+      "id": "sizhong-tree-0",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -157.47,
+        -4.307708997168954,
+        -152.97,
+        4.29
+      ],
+      "point": [
+        -105,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 13,
+      "id": "sizhong-tree-1",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -9.465,
+        71.80630270229629,
+        -3.0150000000000006,
+        78.78
+      ],
+      "point": [
+        -105,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 14,
+      "id": "sizhong-tree-2",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -150.8,
+        -8.390889596980218,
+        -145.60000000000002,
+        0.78
+      ],
+      "point": [
+        -96,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 15,
+      "id": "sizhong-tree-3",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -2.2699999999999996,
+        67.72312210248502,
+        3.83,
+        75.27
+      ],
+      "point": [
+        -96,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 16,
+      "id": "sizhong-tree-4",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -143.60500000000002,
+        -12.474070196791482,
+        -138.755,
+        -2.73
+      ],
+      "point": [
+        -87,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 17,
+      "id": "sizhong-tree-5",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        4.4,
+        65.07289300220194,
+        11.200000000000001,
+        71.76
+      ],
+      "point": [
+        -87,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 18,
+      "id": "sizhong-tree-6",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -136.41,
+        -15.124299297074588,
+        -131.91,
+        -6.24
+      ],
+      "point": [
+        -78,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 19,
+      "id": "sizhong-tree-7",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        11.595,
+        60.98971240239066,
+        18.045,
+        68.25
+      ],
+      "point": [
+        -78,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 20,
+      "id": "sizhong-tree-8",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -129.74,
+        -19.20747989688585,
+        -124.54,
+        -9.75
+      ],
+      "point": [
+        -69,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 21,
+      "id": "sizhong-tree-9",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        18.79,
+        56.90653180257941,
+        24.89,
+        64.74000000000001
+      ],
+      "point": [
+        -69,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 22,
+      "id": "sizhong-tree-10",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -122.545,
+        -21.857708997168956,
+        -117.69500000000001,
+        -13.26
+      ],
+      "point": [
+        -60,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 23,
+      "id": "sizhong-tree-11",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        25.46,
+        54.256302702296296,
+        32.26,
+        61.230000000000004
+      ],
+      "point": [
+        -60,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 24,
+      "id": "sizhong-tree-12",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -115.35000000000001,
+        -25.940889596980217,
+        -110.85000000000001,
+        -16.77
+      ],
+      "point": [
+        -51,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 25,
+      "id": "sizhong-tree-13",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        32.655,
+        50.173122102485024,
+        39.105000000000004,
+        57.72
+      ],
+      "point": [
+        -51,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 26,
+      "id": "sizhong-tree-14",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -108.67999999999999,
+        -30.024070196791484,
+        -103.48,
+        -20.28
+      ],
+      "point": [
+        -42,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 27,
+      "id": "sizhong-tree-15",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        39.85,
+        47.522893002201926,
+        45.949999999999996,
+        54.21
+      ],
+      "point": [
+        -42,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 28,
+      "id": "sizhong-tree-16",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -101.485,
+        -32.67429929707458,
+        -96.635,
+        -23.79
+      ],
+      "point": [
+        -33,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 29,
+      "id": "sizhong-tree-17",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        46.52,
+        43.43971240239066,
+        53.32,
+        50.7
+      ],
+      "point": [
+        -33,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 30,
+      "id": "sizhong-tree-18",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -94.29,
+        -36.757479896885854,
+        -89.79,
+        -27.3
+      ],
+      "point": [
+        -24,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 31,
+      "id": "sizhong-tree-19",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        53.715,
+        39.356531802579404,
+        60.165000000000006,
+        47.190000000000005
+      ],
+      "point": [
+        -24,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 32,
+      "id": "sizhong-tree-20",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -87.61999999999999,
+        -39.40770899716895,
+        -82.42,
+        -30.810000000000002
+      ],
+      "point": [
+        -15,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 33,
+      "id": "sizhong-tree-21",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        60.910000000000004,
+        36.70630270229629,
+        67.01,
+        43.68
+      ],
+      "point": [
+        -15,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 34,
+      "id": "sizhong-tree-22",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -80.425,
+        -43.49088959698022,
+        -75.575,
+        -34.32
+      ],
+      "point": [
+        -6,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 35,
+      "id": "sizhong-tree-23",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        67.58,
+        32.62312210248503,
+        74.38000000000001,
+        40.17
+      ],
+      "point": [
+        -6,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 36,
+      "id": "sizhong-tree-24",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -73.23,
+        -47.57407019679148,
+        -68.73,
+        -37.83
+      ],
+      "point": [
+        3,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 37,
+      "id": "sizhong-tree-25",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        74.775,
+        29.97289300220193,
+        81.225,
+        36.660000000000004
+      ],
+      "point": [
+        3,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 38,
+      "id": "sizhong-tree-26",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -66.56,
+        -50.224299297074595,
+        -61.36,
+        -41.34
+      ],
+      "point": [
+        12,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 39,
+      "id": "sizhong-tree-27",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        81.97,
+        25.88971240239066,
+        88.07,
+        33.15
+      ],
+      "point": [
+        12,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 40,
+      "id": "sizhong-tree-28",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -59.365,
+        -54.30747989688585,
+        -54.51500000000001,
+        -44.85
+      ],
+      "point": [
+        21,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 41,
+      "id": "sizhong-tree-29",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        88.64,
+        21.8065318025794,
+        95.44000000000001,
+        29.64
+      ],
+      "point": [
+        21,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 42,
+      "id": "sizhong-tree-30",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -52.17,
+        -56.95770899716895,
+        -47.67,
+        -48.36
+      ],
+      "point": [
+        30,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 43,
+      "id": "sizhong-tree-31",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        95.83500000000001,
+        19.156302702296294,
+        102.285,
+        26.130000000000003
+      ],
+      "point": [
+        30,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 44,
+      "id": "sizhong-tree-32",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -45.5,
+        -61.04088959698022,
+        -40.3,
+        -51.870000000000005
+      ],
+      "point": [
+        39,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 45,
+      "id": "sizhong-tree-33",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        103.03,
+        15.07312210248503,
+        109.13,
+        22.62
+      ],
+      "point": [
+        39,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 46,
+      "id": "sizhong-tree-34",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -38.305,
+        -65.12407019679148,
+        -33.455000000000005,
+        -55.38
+      ],
+      "point": [
+        48,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 47,
+      "id": "sizhong-tree-35",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        109.7,
+        12.422893002201924,
+        116.50000000000001,
+        19.11
+      ],
+      "point": [
+        48,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 48,
+      "id": "sizhong-tree-36",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -31.11,
+        -67.77429929707459,
+        -26.61,
+        -58.89
+      ],
+      "point": [
+        57,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 49,
+      "id": "sizhong-tree-37",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        116.89500000000001,
+        8.339712402390663,
+        123.345,
+        15.600000000000001
+      ],
+      "point": [
+        57,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 50,
+      "id": "sizhong-tree-38",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -24.44,
+        -71.85747989688585,
+        -19.24,
+        -62.400000000000006
+      ],
+      "point": [
+        66,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 51,
+      "id": "sizhong-tree-39",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        124.09,
+        4.2565318025793974,
+        130.19,
+        12.09
+      ],
+      "point": [
+        66,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 52,
+      "id": "sizhong-tree-40",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -17.245,
+        -74.50770899716895,
+        -12.395,
+        -65.91
+      ],
+      "point": [
+        75,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 53,
+      "id": "sizhong-tree-41",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        130.76,
+        1.6063027022962926,
+        137.56,
+        8.58
+      ],
+      "point": [
+        75,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 54,
+      "id": "sizhong-tree-42",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -10.05,
+        -78.59088959698022,
+        -5.550000000000001,
+        -69.42
+      ],
+      "point": [
+        84,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 55,
+      "id": "sizhong-tree-43",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        137.955,
+        -2.476877897514971,
+        144.405,
+        5.07
+      ],
+      "point": [
+        84,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 56,
+      "id": "sizhong-tree-44",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -3.38,
+        -82.67407019679149,
+        1.82,
+        -72.93
+      ],
+      "point": [
+        93,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 57,
+      "id": "sizhong-tree-45",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        145.15,
+        -5.127106997798075,
+        151.25000000000003,
+        1.56
+      ],
+      "point": [
+        93,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 58,
+      "id": "sizhong-tree-46",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        3.8150000000000004,
+        -85.32429929707459,
+        8.665,
+        -76.44
+      ],
+      "point": [
+        102,
+        -94
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 59,
+      "id": "sizhong-tree-47",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        151.82,
+        -9.210287597609339,
+        158.62,
+        -1.9500000000000002
+      ],
+      "point": [
+        102,
+        97
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 60,
+      "id": "sizhong-tree-48",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -159.83,
+        3.7631221024850294,
+        -153.73,
+        11.31
+      ],
+      "point": [
+        -115,
+        -86
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 61,
+      "id": "sizhong-tree-49",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        20.195,
+        -88.13407019679148,
+        25.045,
+        -78.39
+      ],
+      "point": [
+        115,
+        -86
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 62,
+      "id": "sizhong-tree-50",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -152.38000000000002,
+        8.522893002201926,
+        -145.58,
+        15.21
+      ],
+      "point": [
+        -115,
+        -76
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 63,
+      "id": "sizhong-tree-51",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        28.17,
+        -83.3742992970746,
+        32.67,
+        -74.49000000000001
+      ],
+      "point": [
+        115,
+        -76
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 64,
+      "id": "sizhong-tree-52",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -144.405,
+        11.849712402390661,
+        -137.955,
+        19.11
+      ],
+      "point": [
+        -115,
+        -66
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 65,
+      "id": "sizhong-tree-53",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        35.62,
+        -80.04747989688585,
+        40.82,
+        -70.59
+      ],
+      "point": [
+        115,
+        -66
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 66,
+      "id": "sizhong-tree-54",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -136.43,
+        15.1765318025794,
+        -130.32999999999998,
+        23.01
+      ],
+      "point": [
+        -115,
+        -56
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 67,
+      "id": "sizhong-tree-55",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        43.595000000000006,
+        -75.28770899716895,
+        48.445,
+        -66.69
+      ],
+      "point": [
+        115,
+        -56
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 68,
+      "id": "sizhong-tree-56",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -128.98,
+        19.93630270229629,
+        -122.17999999999999,
+        26.91
+      ],
+      "point": [
+        -115,
+        -46
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 69,
+      "id": "sizhong-tree-57",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        51.57,
+        -71.96088959698022,
+        56.07,
+        -62.79
+      ],
+      "point": [
+        115,
+        -46
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 70,
+      "id": "sizhong-tree-58",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -121.005,
+        23.26312210248503,
+        -114.555,
+        30.810000000000002
+      ],
+      "point": [
+        -115,
+        -36
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 71,
+      "id": "sizhong-tree-59",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        59.02,
+        -68.63407019679148,
+        64.22,
+        -58.89
+      ],
+      "point": [
+        115,
+        -36
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 72,
+      "id": "sizhong-tree-60",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -113.03,
+        28.022893002201926,
+        -106.93,
+        34.71
+      ],
+      "point": [
+        -115,
+        -26
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 73,
+      "id": "sizhong-tree-61",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        66.995,
+        -63.874299297074586,
+        71.845,
+        -54.99
+      ],
+      "point": [
+        115,
+        -26
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 74,
+      "id": "sizhong-tree-62",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -105.58000000000001,
+        31.34971240239066,
+        -98.78,
+        38.61
+      ],
+      "point": [
+        -115,
+        -16
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 75,
+      "id": "sizhong-tree-63",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        74.97,
+        -60.547479896885854,
+        79.47,
+        -51.09
+      ],
+      "point": [
+        115,
+        -16
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 76,
+      "id": "sizhong-tree-64",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -97.605,
+        34.6765318025794,
+        -91.15500000000002,
+        42.51
+      ],
+      "point": [
+        -115,
+        -6
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 77,
+      "id": "sizhong-tree-65",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        82.42,
+        -55.78770899716896,
+        87.61999999999999,
+        -47.190000000000005
+      ],
+      "point": [
+        115,
+        -6
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 78,
+      "id": "sizhong-tree-66",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -89.63,
+        39.436302702296295,
+        -83.53,
+        46.410000000000004
+      ],
+      "point": [
+        -115,
+        4
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 79,
+      "id": "sizhong-tree-67",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        90.39500000000001,
+        -52.460889596980216,
+        95.245,
+        -43.29
+      ],
+      "point": [
+        115,
+        4
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 80,
+      "id": "sizhong-tree-68",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -82.18,
+        42.76312210248503,
+        -75.38,
+        50.31
+      ],
+      "point": [
+        -115,
+        14
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 81,
+      "id": "sizhong-tree-69",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        98.37,
+        -49.134070196791484,
+        102.87,
+        -39.39
+      ],
+      "point": [
+        115,
+        14
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 82,
+      "id": "sizhong-tree-70",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -74.205,
+        47.522893002201926,
+        -67.75500000000001,
+        54.21
+      ],
+      "point": [
+        -115,
+        24
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 83,
+      "id": "sizhong-tree-71",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        105.82000000000001,
+        -44.374299297074586,
+        111.02,
+        -35.49
+      ],
+      "point": [
+        115,
+        24
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 84,
+      "id": "sizhong-tree-72",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -66.23,
+        50.84971240239066,
+        -60.13,
+        58.11
+      ],
+      "point": [
+        -115,
+        34
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 85,
+      "id": "sizhong-tree-73",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        113.795,
+        -41.04747989688585,
+        118.645,
+        -31.59
+      ],
+      "point": [
+        115,
+        34
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 86,
+      "id": "sizhong-tree-74",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -58.78,
+        54.176531802579404,
+        -51.980000000000004,
+        62.010000000000005
+      ],
+      "point": [
+        -115,
+        44
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 87,
+      "id": "sizhong-tree-75",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        121.77000000000001,
+        -36.287708997168956,
+        126.27000000000001,
+        -27.69
+      ],
+      "point": [
+        115,
+        44
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 88,
+      "id": "sizhong-tree-76",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -50.805,
+        58.93630270229629,
+        -44.355,
+        65.91
+      ],
+      "point": [
+        -115,
+        54
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 89,
+      "id": "sizhong-tree-77",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        129.22,
+        -32.960889596980216,
+        134.42,
+        -23.79
+      ],
+      "point": [
+        115,
+        54
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 90,
+      "id": "sizhong-tree-78",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -42.83,
+        62.26312210248503,
+        -36.730000000000004,
+        69.81
+      ],
+      "point": [
+        -115,
+        64
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 91,
+      "id": "sizhong-tree-79",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        137.195,
+        -29.634070196791484,
+        142.04500000000002,
+        -19.89
+      ],
+      "point": [
+        115,
+        64
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 92,
+      "id": "sizhong-tree-80",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -35.38,
+        67.02289300220193,
+        -28.580000000000002,
+        73.71000000000001
+      ],
+      "point": [
+        -115,
+        74
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 93,
+      "id": "sizhong-tree-81",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        145.17000000000002,
+        -24.874299297074586,
+        149.67000000000002,
+        -15.99
+      ],
+      "point": [
+        115,
+        74
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 94,
+      "id": "sizhong-tree-82",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -27.405,
+        70.34971240239067,
+        -20.955,
+        77.61
+      ],
+      "point": [
+        -115,
+        84
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 95,
+      "id": "sizhong-tree-83",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        152.62,
+        -21.54747989688585,
+        157.82,
+        -12.09
+      ],
+      "point": [
+        115,
+        84
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "常绿乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 96,
+      "id": "sizhong-tree-84",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -70.13,
+        -13.293468197420601,
+        -64.03,
+        -5.46
+      ],
+      "point": [
+        -36,
+        -50
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 97,
+      "id": "sizhong-tree-85",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -60.945,
+        -16.827106997798076,
+        -54.495,
+        -10.14
+      ],
+      "point": [
+        -24,
+        -50
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 98,
+      "id": "sizhong-tree-86",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -62.68,
+        -8.533697297703707,
+        -55.88,
+        -1.56
+      ],
+      "point": [
+        -36,
+        -40
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 99,
+      "id": "sizhong-tree-87",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -52.97,
+        -13.50028759760934,
+        -46.870000000000005,
+        -6.24
+      ],
+      "point": [
+        -24,
+        -40
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 100,
+      "id": "sizhong-tree-88",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -54.705000000000005,
+        -5.206877897514971,
+        -48.255,
+        2.34
+      ],
+      "point": [
+        -36,
+        -30
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 101,
+      "id": "sizhong-tree-89",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -45.52,
+        -10.173468197420602,
+        -38.720000000000006,
+        -2.34
+      ],
+      "point": [
+        -24,
+        -30
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 102,
+      "id": "sizhong-tree-90",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -46.73,
+        -0.44710699779807506,
+        -40.63,
+        6.24
+      ],
+      "point": [
+        -36,
+        -20
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 103,
+      "id": "sizhong-tree-91",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -37.545,
+        -5.413697297703708,
+        -31.095,
+        1.56
+      ],
+      "point": [
+        -24,
+        -20
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 104,
+      "id": "sizhong-tree-92",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -39.28,
+        2.8797124023906617,
+        -32.480000000000004,
+        10.14
+      ],
+      "point": [
+        -36,
+        -10
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 105,
+      "id": "sizhong-tree-93",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -29.57,
+        -2.086877897514971,
+        -23.47,
+        5.46
+      ],
+      "point": [
+        -24,
+        -10
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 106,
+      "id": "sizhong-tree-94",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -31.305,
+        6.2065318025793985,
+        -24.855000000000004,
+        14.040000000000001
+      ],
+      "point": [
+        -36,
+        0
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 107,
+      "id": "sizhong-tree-95",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -22.119999999999997,
+        2.672893002201924,
+        -15.319999999999999,
+        9.36
+      ],
+      "point": [
+        -24,
+        0
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 108,
+      "id": "sizhong-tree-96",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -23.330000000000002,
+        10.966302702296293,
+        -17.23,
+        17.94
+      ],
+      "point": [
+        -36,
+        10
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 109,
+      "id": "sizhong-tree-97",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -14.145,
+        5.999712402390661,
+        -7.695,
+        13.26
+      ],
+      "point": [
+        -24,
+        10
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 110,
+      "id": "sizhong-tree-98",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -15.88,
+        14.293122102485029,
+        -9.08,
+        21.84
+      ],
+      "point": [
+        -36,
+        20
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 111,
+      "id": "sizhong-tree-99",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -6.17,
+        9.326531802579398,
+        -0.07000000000000028,
+        17.16
+      ],
+      "point": [
+        -24,
+        20
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 112,
+      "id": "sizhong-tree-100",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -7.904999999999999,
+        19.052893002201927,
+        -1.455,
+        25.740000000000002
+      ],
+      "point": [
+        -36,
+        30
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 113,
+      "id": "sizhong-tree-101",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        1.2799999999999998,
+        14.086302702296294,
+        8.08,
+        21.060000000000002
+      ],
+      "point": [
+        -24,
+        30
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 114,
+      "id": "sizhong-tree-102",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        0.07000000000000028,
+        22.379712402390663,
+        6.17,
+        29.64
+      ],
+      "point": [
+        -36,
+        40
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 115,
+      "id": "sizhong-tree-103",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        9.255,
+        17.41312210248503,
+        15.705,
+        24.96
+      ],
+      "point": [
+        -24,
+        40
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 116,
+      "id": "sizhong-tree-104",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        7.52,
+        25.7065318025794,
+        14.32,
+        33.54
+      ],
+      "point": [
+        -36,
+        50
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 117,
+      "id": "sizhong-tree-105",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        17.23,
+        22.172893002201924,
+        23.330000000000002,
+        28.86
+      ],
+      "point": [
+        -24,
+        50
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 118,
+      "id": "sizhong-tree-106",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -14.925,
+        -41.68369729770371,
+        -8.475000000000001,
+        -34.71
+      ],
+      "point": [
+        37,
+        -52
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 119,
+      "id": "sizhong-tree-107",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -6.52,
+        -37.68028759760934,
+        0.2799999999999998,
+        -30.42
+      ],
+      "point": [
+        37,
+        -41
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 120,
+      "id": "sizhong-tree-108",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        2.41,
+        -33.67687789751497,
+        8.51,
+        -26.130000000000003
+      ],
+      "point": [
+        37,
+        -30
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 121,
+      "id": "sizhong-tree-109",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        10.815000000000001,
+        -29.673468197420604,
+        17.265,
+        -21.84
+      ],
+      "point": [
+        37,
+        -19
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 122,
+      "id": "sizhong-tree-110",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        19.220000000000002,
+        -24.237106997798076,
+        26.02,
+        -17.55
+      ],
+      "point": [
+        37,
+        -8
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 123,
+      "id": "sizhong-tree-111",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        28.150000000000002,
+        -20.233697297703706,
+        34.25,
+        -13.26
+      ],
+      "point": [
+        37,
+        3
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 124,
+      "id": "sizhong-tree-112",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        36.555,
+        -16.23028759760934,
+        43.005,
+        -8.97
+      ],
+      "point": [
+        37,
+        14
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 125,
+      "id": "sizhong-tree-113",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        44.96,
+        -12.22687789751497,
+        51.76,
+        -4.68
+      ],
+      "point": [
+        37,
+        25
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 126,
+      "id": "sizhong-tree-114",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -123.17,
+        10.886531802579396,
+        -117.07000000000001,
+        18.72
+      ],
+      "point": [
+        -101,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 127,
+      "id": "sizhong-tree-115",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -53.145,
+        47.132893002201925,
+        -46.695,
+        53.82
+      ],
+      "point": [
+        -101,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 128,
+      "id": "sizhong-tree-116",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -115.72000000000001,
+        7.846302702296293,
+        -108.92,
+        14.82
+      ],
+      "point": [
+        -91,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 129,
+      "id": "sizhong-tree-117",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -45.17,
+        42.65971240239066,
+        -39.07000000000001,
+        49.92
+      ],
+      "point": [
+        -91,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 130,
+      "id": "sizhong-tree-118",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -107.745,
+        3.373122102485029,
+        -101.29500000000002,
+        10.92
+      ],
+      "point": [
+        -81,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 131,
+      "id": "sizhong-tree-119",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -37.72,
+        38.1865318025794,
+        -30.92,
+        46.02
+      ],
+      "point": [
+        -81,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 132,
+      "id": "sizhong-tree-120",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -99.77,
+        0.3328930022019252,
+        -93.67,
+        7.0200000000000005
+      ],
+      "point": [
+        -71,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 133,
+      "id": "sizhong-tree-121",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -29.744999999999997,
+        35.146302702296296,
+        -23.295,
+        42.120000000000005
+      ],
+      "point": [
+        -71,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 134,
+      "id": "sizhong-tree-122",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -92.32000000000001,
+        -4.140287597609339,
+        -85.52,
+        3.12
+      ],
+      "point": [
+        -61,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 135,
+      "id": "sizhong-tree-123",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -21.77,
+        30.673122102485028,
+        -15.669999999999998,
+        38.22
+      ],
+      "point": [
+        -61,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 136,
+      "id": "sizhong-tree-124",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -84.345,
+        -8.613468197420602,
+        -77.89500000000001,
+        -0.78
+      ],
+      "point": [
+        -51,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 137,
+      "id": "sizhong-tree-125",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -14.32,
+        27.632893002201925,
+        -7.52,
+        34.32
+      ],
+      "point": [
+        -51,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 138,
+      "id": "sizhong-tree-126",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -76.37,
+        -11.653697297703708,
+        -70.27000000000001,
+        -4.68
+      ],
+      "point": [
+        -41,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 139,
+      "id": "sizhong-tree-127",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -6.345,
+        23.159712402390664,
+        0.10499999999999954,
+        30.42
+      ],
+      "point": [
+        -41,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 140,
+      "id": "sizhong-tree-128",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -68.92,
+        -16.126877897514973,
+        -62.12,
+        -8.58
+      ],
+      "point": [
+        -31,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 141,
+      "id": "sizhong-tree-129",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        1.63,
+        18.686531802579395,
+        7.7299999999999995,
+        26.52
+      ],
+      "point": [
+        -31,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 142,
+      "id": "sizhong-tree-130",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -60.945,
+        -19.167106997798076,
+        -54.495,
+        -12.48
+      ],
+      "point": [
+        -21,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 143,
+      "id": "sizhong-tree-131",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        9.08,
+        15.646302702296293,
+        15.88,
+        22.62
+      ],
+      "point": [
+        -21,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 144,
+      "id": "sizhong-tree-132",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -52.97,
+        -23.640287597609337,
+        -46.870000000000005,
+        -16.38
+      ],
+      "point": [
+        -11,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 145,
+      "id": "sizhong-tree-133",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        17.055,
+        11.173122102485028,
+        23.505000000000003,
+        18.72
+      ],
+      "point": [
+        -11,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 146,
+      "id": "sizhong-tree-134",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -45.52,
+        -28.1134681974206,
+        -38.720000000000006,
+        -20.28
+      ],
+      "point": [
+        -1,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 147,
+      "id": "sizhong-tree-135",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        25.03,
+        8.132893002201925,
+        31.130000000000003,
+        14.82
+      ],
+      "point": [
+        -1,
+        37
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 148,
+      "id": "sizhong-tree-136",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -37.545,
+        -31.153697297703708,
+        -31.095,
+        -24.18
+      ],
+      "point": [
+        9,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 149,
+      "id": "sizhong-tree-137",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -29.919999999999998,
+        -35.34028759760934,
+        -23.12,
+        -28.080000000000002
+      ],
+      "point": [
+        19,
+        -53
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "庭荫乔木",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 150,
+      "id": "sizhong-tree-138",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -57.65,
+        45.49312210248503,
+        -51.550000000000004,
+        53.04
+      ],
+      "point": [
+        -103,
+        33
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 151,
+      "id": "sizhong-tree-139",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -32.865,
+        33.5065318025794,
+        -26.415,
+        41.34
+      ],
+      "point": [
+        -72,
+        34
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 152,
+      "id": "sizhong-tree-140",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -24.46,
+        35.04289300220193,
+        -17.660000000000004,
+        41.730000000000004
+      ],
+      "point": [
+        -67,
+        40
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 153,
+      "id": "sizhong-tree-141",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -24.110000000000003,
+        23.836302702296294,
+        -18.01,
+        30.810000000000002
+      ],
+      "point": [
+        -53,
+        26
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 154,
+      "id": "sizhong-tree-142",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -19.604999999999997,
+        19.649712402390662,
+        -13.155,
+        26.91
+      ],
+      "point": [
+        -45,
+        24
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 155,
+      "id": "sizhong-tree-143",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -67.36,
+        -0.5268778975149706,
+        -60.56,
+        7.0200000000000005
+      ],
+      "point": [
+        -50,
+        -32
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 156,
+      "id": "sizhong-tree-144",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -56.089999999999996,
+        5.426531802579397,
+        -49.99,
+        13.26
+      ],
+      "point": [
+        -51,
+        -17
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 157,
+      "id": "sizhong-tree-145",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -80.445,
+        4.622893002201925,
+        -73.995,
+        11.31
+      ],
+      "point": [
+        -64,
+        -35
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 158,
+      "id": "sizhong-tree-146",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -82.18,
+        14.476302702296291,
+        -75.38,
+        21.45
+      ],
+      "point": [
+        -78,
+        -23
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 159,
+      "id": "sizhong-tree-147",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -3.05,
+        -2.580287597609339,
+        3.05,
+        4.68
+      ],
+      "point": [
+        -6,
+        6
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 160,
+      "id": "sizhong-tree-148",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        6.135,
+        -4.426877897514971,
+        12.584999999999999,
+        3.12
+      ],
+      "point": [
+        2,
+        10
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 161,
+      "id": "sizhong-tree-149",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        9.08,
+        -11.733468197420603,
+        15.88,
+        -3.9000000000000004
+      ],
+      "point": [
+        13,
+        3
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 162,
+      "id": "sizhong-tree-150",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        36.730000000000004,
+        4.622893002201925,
+        42.83,
+        11.31
+      ],
+      "point": [
+        11,
+        40
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 163,
+      "id": "sizhong-tree-151",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        40.455,
+        -0.7336972977037073,
+        46.905,
+        6.24
+      ],
+      "point": [
+        20,
+        36
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 164,
+      "id": "sizhong-tree-152",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -1.8399999999999999,
+        35.63971240239066,
+        4.96,
+        42.9
+      ],
+      "point": [
+        -54,
+        56
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 165,
+      "id": "sizhong-tree-153",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        40.63,
+        13.513122102485031,
+        46.73,
+        21.060000000000002
+      ],
+      "point": [
+        1,
+        55
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 166,
+      "id": "sizhong-tree-154",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        56.835,
+        4.2565318025793974,
+        63.285000000000004,
+        12.09
+      ],
+      "point": [
+        23,
+        54
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 167,
+      "id": "sizhong-tree-155",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        128.42,
+        -24.237106997798076,
+        135.22,
+        -17.55
+      ],
+      "point": [
+        107,
+        62
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 168,
+      "id": "sizhong-tree-156",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        100.69000000000001,
+        10.576302702296292,
+        106.79,
+        17.55
+      ],
+      "point": [
+        44,
+        89
+      ],
+      "positionStatus": "illustrated planting",
+      "species": "银杏",
+      "dimensionsStatus": "estimated"
+    },
+    {
+      "owner": 169,
+      "id": "bench-0",
+      "placeId": "teaching-court",
+      "kind": "prop",
+      "bounds": [
+        -50.84040000000001,
+        11.720920740396346,
+        -47.92320000000001,
+        13.9542
+      ],
+      "point": [
+        -50,
+        -15
+      ]
+    },
+    {
+      "owner": 170,
+      "id": "bench-1",
+      "placeId": "teaching-court",
+      "kind": "prop",
+      "bounds": [
+        -56.30040000000001,
+        8.990920740396348,
+        -53.3832,
+        11.224200000000002
+      ],
+      "point": [
+        -50,
+        -22
+      ]
+    },
+    {
+      "owner": 171,
+      "id": "bench-2",
+      "placeId": "reading-garden",
+      "kind": "prop",
+      "bounds": [
+        -36.8004,
+        35.90092074039635,
+        -33.88320000000001,
+        38.1342
+      ],
+      "point": [
+        -72,
+        25
+      ]
+    },
+    {
+      "owner": 172,
+      "id": "bench-3",
+      "placeId": "reading-garden",
+      "kind": "prop",
+      "bounds": [
+        -43.82040000000001,
+        39.41092074039636,
+        -40.90320000000001,
+        41.644200000000005
+      ],
+      "point": [
+        -81,
+        25
+      ]
+    },
+    {
+      "owner": 173,
+      "id": "bench-4",
+      "placeId": "reading-garden",
+      "kind": "prop",
+      "bounds": [
+        -46.940400000000004,
+        47.990920740396355,
+        -44.02320000000001,
+        50.2242
+      ],
+      "point": [
+        -94,
+        34
+      ]
+    },
+    {
+      "owner": 174,
+      "id": "bench-5",
+      "placeId": "main-gate",
+      "kind": "prop",
+      "bounds": [
+        20.919600000000003,
+        42.920920740396355,
+        23.836800000000007,
+        45.1542
+      ],
+      "point": [
+        -44,
+        71
+      ]
+    },
+    {
+      "owner": 175,
+      "id": "bench-6",
+      "placeId": "basketball-courts",
+      "kind": "prop",
+      "bounds": [
+        57.5796,
+        -5.829079259603653,
+        60.4968,
+        -3.5957999999999997
+      ],
+      "point": [
+        42,
+        32
+      ]
+    },
+    {
+      "owner": 176,
+      "id": "bench-7",
+      "placeId": "basketball-courts",
+      "kind": "prop",
+      "bounds": [
+        118.4196,
+        -14.40907925960365,
+        121.33680000000001,
+        -12.1758
+      ],
+      "point": [
+        92,
+        60
+      ]
+    },
+    {
+      "owner": 177,
+      "id": "football-goal-0",
+      "placeId": "athletics-field",
+      "kind": "prop",
+      "bounds": [
+        29.796000000000003,
+        -47.80375249921361,
+        36.23100000000001,
+        -42.724500000000006
+      ],
+      "point": [
+        78,
+        -35
+      ]
+    },
+    {
+      "owner": 178,
+      "id": "football-goal-2",
+      "placeId": "athletics-field",
+      "kind": "prop",
+      "bounds": [
+        72.96900000000001,
+        -26.743752499213606,
+        79.4118,
+        -21.138
+      ],
+      "point": [
+        78,
+        19
+      ]
+    },
+    {
+      "owner": 179,
+      "id": "backboard-0-0",
+      "placeId": "basketball-courts",
+      "kind": "prop",
+      "bounds": [
+        68.5698,
+        -2.5637882786536794,
+        70.2702,
+        2.2034999999999996
+      ],
+      "point": [
+        42,
+        47
+      ]
+    },
+    {
+      "owner": 180,
+      "id": "backboard-0-2",
+      "placeId": "basketball-courts",
+      "kind": "prop",
+      "bounds": [
+        92.74980000000001,
+        -14.653788278653682,
+        94.45020000000001,
+        -10.2765
+      ],
+      "point": [
+        73,
+        47
+      ]
+    },
+    {
+      "owner": 181,
+      "id": "backboard-1-0",
+      "placeId": "basketball-courts",
+      "kind": "prop",
+      "bounds": [
+        96.6498,
+        -16.60378827865368,
+        98.3502,
+        -11.836500000000001
+      ],
+      "point": [
+        78,
+        47
+      ]
+    },
+    {
+      "owner": 182,
+      "id": "backboard-1-2",
+      "placeId": "basketball-courts",
+      "kind": "prop",
+      "bounds": [
+        120.8298,
+        -28.693788278653685,
+        122.53020000000001,
+        -24.3165
+      ],
+      "point": [
+        109,
+        47
+      ]
+    }
+  ],
+  "buildingCount": 11,
+  "sourcePhotoBillboardsOnMap": 0,
+  "sourceFootprintsUnmodified": false,
+  "allBuildingsUseSameRenderer": true,
+  "footprintPolicy": "Original campus composition; shared architectural solids drive collision, minimap and depth.",
+  "styleBoundary": "Historic gate and hexagonal classrooms are based on published sources; distances, facades and heights are illustrated.",
+  "assetProvenance": "Original Beijing No. 4 procedural pixel art rendered by the upstream metric raster/depth engine.",
+  "landscape": {
+    "sourceTrees": 157,
+    "sourceBenches": 8,
+    "displayedTrees": 157,
+    "displayedBenches": 8,
+    "rejected": [],
+    "randomlyPlacedTrees": 0,
+    "positions": "deliberate-schematic-planting; not surveyed",
+    "canopiesAndBenchOrientations": "inferred",
+    "sources": [
+      {
+        "id": "school-official",
+        "title": "北京市第四中学 · 基本信息",
+        "url": "https://bhsf.lezhiyun.com/cms/bjsz/jbxx.jhtml",
+        "usedFor": "校名、校址、历史和校园活动",
+        "credit": "北京市第四中学"
+      }
+    ]
+  },
+  "overview": "overview-sizhong.png"
+}

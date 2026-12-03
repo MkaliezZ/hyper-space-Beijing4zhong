@@ -1,0 +1,9 @@
+{
+  "schema": "hyper-dimension.geo-campus/v1",
+  "spaceId": "sizhong-beijing",
+  "name": "北京四中 · 高中部",
+  "geometry": "campus.json",
+  "reception": "reception.json",
+  "geometryHash": "b0d774b1e1e8380009e503b4857803735aff959edca0145537ff7d9872c018d2",
+  "host": "北京四中高中部校园"
+}

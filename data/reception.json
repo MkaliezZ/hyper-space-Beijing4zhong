@@ -1,0 +1,268 @@
+{
+  "format": "sizhong.reception-binding/v1",
+  "knowledge": [
+    {
+      "id": "sizhong-main-gate",
+      "title": "四中老校门",
+      "body": "学校的“校园变迁”保存了1928—1985年校门影像。看中央高拱、两旁小拱和层层出挑的砖檐；从中门穿过，便走上这座像素校园的林荫道。",
+      "keywords": [
+        "四中老校门",
+        "main-gate",
+        "校园生活",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市第四中学 · 校园变迁",
+      "entityId": "main-gate"
+    },
+    {
+      "id": "sizhong-honeycomb-classrooms",
+      "title": "六角教室",
+      "body": "四中教学楼的六边形教室以蜂窝方式组合。沿着楼前走一圈，可以从折线窗带与连续屋顶读出一间间教室的轮廓。",
+      "keywords": [
+        "六角教室",
+        "honeycomb-classrooms",
+        "学习空间",
+        "四中",
+        "六边形",
+        "六角形",
+        "蜂窝教室",
+        "蜂窝教学楼",
+        "蜂窝"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "《建筑设计方法》· 图5-15 北京四中六角形教室组合",
+      "entityId": "honeycomb-classrooms"
+    },
+    {
+      "id": "sizhong-teaching-wing",
+      "title": "庭院教学楼",
+      "body": "教学楼、连廊与内院是这段校园漫游的主角。浅色楼翼伸向庭院，可以沿外廊走到北侧的六角教室。",
+      "keywords": [
+        "庭院教学楼",
+        "teaching-wing",
+        "学习空间",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市建筑志 · 北京四中校舍",
+      "entityId": "teaching-wing"
+    },
+    {
+      "id": "sizhong-laboratory",
+      "title": "科技实验楼",
+      "body": "科技实验楼承接四中的实验教学。在像素场景里，蓝绿色的实验窗带、西侧楼梯间和屋顶设备层标出了它的位置。",
+      "keywords": [
+        "科技实验楼",
+        "laboratory",
+        "学习空间",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市建筑志 · 北京四中校舍",
+      "entityId": "laboratory"
+    },
+    {
+      "id": "sizhong-library",
+      "title": "图书馆",
+      "body": "四中图书馆是校园的阅读空间。阅览窗外安排了一片树荫，适合在漫游中停步读书，或查看这里的校园活动。",
+      "keywords": [
+        "图书馆",
+        "library",
+        "人文与艺术",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市第四中学 · 图书馆",
+      "entityId": "library"
+    },
+    {
+      "id": "sizhong-assembly-hall",
+      "title": "礼堂",
+      "body": "礼堂是四中校舍建筑群的一部分。这里把音乐会和集会放在同一屋檐下，台阶和门廊朝向教学庭院。",
+      "keywords": [
+        "礼堂",
+        "assembly-hall",
+        "人文与艺术",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市建筑志 · 北京四中校舍",
+      "entityId": "assembly-hall"
+    },
+    {
+      "id": "sizhong-historic-office",
+      "title": "老校长室",
+      "body": "老校长室与老校门一同留在四中校友的校园记忆里。游戏以一座灰瓦屋、木格窗和石台阶讲述这段校史。",
+      "keywords": [
+        "老校长室",
+        "historic-office",
+        "人文与艺术",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "央视 · 访北京四中师生与校友李敖",
+      "entityId": "historic-office"
+    },
+    {
+      "id": "sizhong-art-building",
+      "title": "艺术活动室",
+      "body": "四中学生参加音乐、书画和摄影活动。游戏把这些活动聚在一座带北向采光窗的工作室里，走出门廊就是阅读小园。",
+      "keywords": [
+        "艺术活动室",
+        "art-building",
+        "人文与艺术",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市第四中学 · 基本信息",
+      "entityId": "art-building"
+    },
+    {
+      "id": "sizhong-dining-hall",
+      "title": "学生食堂",
+      "body": "四中校舍资料中记录了饭厅。在这座数字校园，暖色配餐厅与临街雨棚连成一排，午间从主路就能找到。",
+      "keywords": [
+        "学生食堂",
+        "dining-hall",
+        "校园生活",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市建筑志 · 北京四中校舍",
+      "entityId": "dining-hall"
+    },
+    {
+      "id": "sizhong-gymnasium",
+      "title": "体育馆",
+      "body": "场馆服务日常体育教学与训练。沿着跑道北侧进入馆前广场，能看到大跨度屋顶和高处的一圈采光窗。",
+      "keywords": [
+        "体育馆",
+        "gymnasium",
+        "体育与运动",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市建筑志 · 北京四中校舍",
+      "entityId": "gymnasium"
+    },
+    {
+      "id": "sizhong-swimming-hall",
+      "title": "游泳馆",
+      "body": "游泳是四中具有传统的体育项目之一。馆体以浅色屋顶、蓝绿色玻璃和连续天窗区分于操场另一端的体育馆。",
+      "keywords": [
+        "游泳馆",
+        "swimming-hall",
+        "体育与运动",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市建筑志 · 北京四中校舍",
+      "entityId": "swimming-hall"
+    },
+    {
+      "id": "sizhong-teaching-court",
+      "title": "教学庭院",
+      "body": "几条步道在教学楼之间交会。树池、长椅和石砖拼花围出一块开敞的课间休息地。这里的位置按游戏路线编排。",
+      "keywords": [
+        "教学庭院",
+        "teaching-court",
+        "庭院风景",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "《建筑设计方法》· 图5-15 北京四中六角形教室组合",
+      "entityId": "teaching-court"
+    },
+    {
+      "id": "sizhong-reading-garden",
+      "title": "阅读小园",
+      "body": "图书馆旁的银杏和长椅围出安静的阅读角，是这张地图为四中读书活动创作的小园景。",
+      "keywords": [
+        "阅读小园",
+        "reading-garden",
+        "庭院风景",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市第四中学 · 基本信息",
+      "entityId": "reading-garden"
+    },
+    {
+      "id": "sizhong-athletics-field",
+      "title": "田径场",
+      "body": "红跑道绕过足球场，两端设有白色球门。游戏把跑道缩短为适合步行的尺度，从这里可以继续前往体育馆。",
+      "keywords": [
+        "田径场",
+        "athletics-field",
+        "体育与运动",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市建筑志 · 北京四中校舍",
+      "entityId": "athletics-field"
+    },
+    {
+      "id": "sizhong-basketball-courts",
+      "title": "篮球场",
+      "body": "篮球是四中长期开展的运动项目。两片露天球场并排布置，从场边往南走就到游泳馆。",
+      "keywords": [
+        "篮球场",
+        "basketball-courts",
+        "体育与运动",
+        "四中"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市第四中学 · 基本信息",
+      "entityId": "basketball-courts"
+    },
+    {
+      "id": "sizhong-school",
+      "title": "北京四中高中部与校址",
+      "body": "北京市第四中学始建于1907年，初名顺天中学堂。高中部地址为北京市西城区西黄城根北街甲2号。这段漫游沿着历史校门、六角教室、教学庭院和运动空间展开。",
+      "keywords": [
+        "北京四中",
+        "学校",
+        "历史",
+        "地址",
+        "高中部",
+        "顺天中学堂",
+        "创办",
+        "哪一年",
+        "建校",
+        "始建",
+        "校史",
+        "校址"
+      ],
+      "published": true,
+      "revision": 1,
+      "sourceLabel": "北京市第四中学 · 基本信息"
+    }
+  ],
+  "agents": [
+    {
+      "agentId": "sizhong-reception",
+      "name": "北京四中空间接待",
+      "description": "北京四中资料与校园导览",
+      "skills": [
+        "space.information",
+        "sizhong.campus.route"
+      ]
+    }
+  ]
+}

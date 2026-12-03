@@ -1,0 +1,338 @@
+{
+  "haidian": {
+    "at": "2026-12-01T14:33:51.067Z",
+    "status": "PASS",
+    "space": "haidian-beijing",
+    "fixtureOnly": true,
+    "nativeChecks": [
+      {
+        "name": "actual 海淀外国语 identity and outsider rejection; explicit invitation joins the school",
+        "status": "PASS"
+      },
+      {
+        "name": "owner-only organizations, last-owner protection and 33 school outdoor places",
+        "status": "PASS"
+      },
+      {
+        "name": "Nakama private messages require consent and reject non-participant owner access",
+        "status": "PASS"
+      },
+      {
+        "name": "海淀外国语 avatar saves under authenticated identity; refresh/login restore and CAS",
+        "status": "PASS"
+      },
+      {
+        "name": "backpack and non-destructive stamp require actual outdoor arrival and preserve idempotency",
+        "status": "PASS"
+      },
+      {
+        "name": "native forum moderation, reviewed history and private school visibility",
+        "status": "PASS"
+      },
+      {
+        "name": "reviewed native forum event reconciles to exactly one five-point contribution",
+        "status": "PASS"
+      },
+      {
+        "name": "reviewed public snapshot runs actual pg-boss and ONNX/pgvector indexing",
+        "status": "PASS"
+      },
+      {
+        "name": "withdrawal removes the published source from real reception",
+        "status": "PASS"
+      }
+    ],
+    "login": [
+      "real OIDC authorization-code login and opaque browser cookie",
+      "current owner identity bound to the independent school",
+      "all 23 owner-visible service links resolve through original access checks",
+      "native catalog exposes Haidian reception, six NPCs and the outdoor scene",
+      "original A2A ListTasks works under the actual browser identity"
+    ],
+    "opened": [
+      {
+        "module": "account",
+        "status": 200,
+        "path": "/m1.html"
+      },
+      {
+        "module": "avatar",
+        "status": 200,
+        "path": "/"
+      },
+      {
+        "module": "inventory",
+        "status": 200,
+        "path": "/inventory.html"
+      },
+      {
+        "module": "contacts",
+        "status": 200,
+        "path": "/contacts.html"
+      },
+      {
+        "module": "community",
+        "status": 200,
+        "path": "/community.html"
+      },
+      {
+        "module": "activities",
+        "status": 200,
+        "path": "/activities.html"
+      },
+      {
+        "module": "ranking",
+        "status": 200,
+        "path": "/ranking.html"
+      },
+      {
+        "module": "network",
+        "status": 200,
+        "path": "/network.html"
+      },
+      {
+        "module": "operations",
+        "status": 200,
+        "path": "/operations.html"
+      },
+      {
+        "module": "partners",
+        "status": 200,
+        "path": "/partners.html"
+      },
+      {
+        "module": "environment",
+        "status": 200,
+        "path": "/environment.html"
+      },
+      {
+        "module": "knowledge",
+        "status": 200,
+        "path": "/knowledge.html"
+      },
+      {
+        "module": "session-policy",
+        "status": 200,
+        "path": "/reception-admin.html"
+      },
+      {
+        "module": "agents",
+        "status": 200,
+        "path": "/agents.html"
+      },
+      {
+        "module": "agent-tasks",
+        "status": 200,
+        "path": "/agent-tasks.html"
+      },
+      {
+        "module": "admin",
+        "status": 200,
+        "path": "/admin.html"
+      },
+      {
+        "module": "profile",
+        "status": 200,
+        "path": "/profile.html"
+      },
+      {
+        "module": "social",
+        "status": 200,
+        "path": "/social.html"
+      },
+      {
+        "module": "history",
+        "status": 200,
+        "path": "/history.html"
+      },
+      {
+        "module": "rewards",
+        "status": 200,
+        "path": "/rewards.html"
+      },
+      {
+        "module": "annual",
+        "status": 200,
+        "path": "/annual.html"
+      },
+      {
+        "module": "inbox",
+        "status": 200,
+        "path": "/inbox.html"
+      },
+      {
+        "module": "jobs",
+        "status": 200,
+        "path": "/jobs.html"
+      }
+    ]
+  },
+  "sizhong": {
+    "at": "2026-12-01T14:41:44.041Z",
+    "status": "PASS",
+    "space": "sizhong-beijing",
+    "fixtureOnly": true,
+    "nativeChecks": [
+      {
+        "name": "actual 北京四中 identity and outsider rejection; explicit invitation joins the school",
+        "status": "PASS"
+      },
+      {
+        "name": "owner-only organizations, last-owner protection and complete Sizhong place catalog",
+        "status": "PASS"
+      },
+      {
+        "name": "Nakama private messages require consent and reject non-participant owner access",
+        "status": "PASS"
+      },
+      {
+        "name": "北京四中 avatar saves under authenticated identity; refresh/login restore and CAS",
+        "status": "PASS"
+      },
+      {
+        "name": "backpack and non-destructive stamp require actual outdoor arrival and preserve idempotency",
+        "status": "PASS"
+      },
+      {
+        "name": "native forum moderation, reviewed history and private school visibility",
+        "status": "PASS"
+      },
+      {
+        "name": "reviewed native forum event reconciles to exactly one five-point contribution",
+        "status": "PASS"
+      },
+      {
+        "name": "reviewed public snapshot runs actual pg-boss and ONNX/pgvector indexing",
+        "status": "PASS"
+      },
+      {
+        "name": "withdrawal restores the published school collection and removes the test source from real reception",
+        "status": "PASS"
+      }
+    ],
+    "login": [
+      "real OIDC authorization-code login and opaque browser cookie",
+      "current owner identity bound to the independent school",
+      "all 23 owner-visible service links resolve through original access checks",
+      "native catalog exposes Sizhong reception, six NPCs and the outdoor scene",
+      "original A2A ListTasks works under the actual browser identity"
+    ],
+    "opened": [
+      {
+        "module": "account",
+        "status": 200,
+        "path": "/m1.html"
+      },
+      {
+        "module": "avatar",
+        "status": 200,
+        "path": "/"
+      },
+      {
+        "module": "inventory",
+        "status": 200,
+        "path": "/inventory.html"
+      },
+      {
+        "module": "contacts",
+        "status": 200,
+        "path": "/contacts.html"
+      },
+      {
+        "module": "community",
+        "status": 200,
+        "path": "/community.html"
+      },
+      {
+        "module": "activities",
+        "status": 200,
+        "path": "/activities.html"
+      },
+      {
+        "module": "ranking",
+        "status": 200,
+        "path": "/ranking.html"
+      },
+      {
+        "module": "network",
+        "status": 200,
+        "path": "/network.html"
+      },
+      {
+        "module": "operations",
+        "status": 200,
+        "path": "/operations.html"
+      },
+      {
+        "module": "partners",
+        "status": 200,
+        "path": "/partners.html"
+      },
+      {
+        "module": "environment",
+        "status": 200,
+        "path": "/environment.html"
+      },
+      {
+        "module": "knowledge",
+        "status": 200,
+        "path": "/knowledge.html"
+      },
+      {
+        "module": "session-policy",
+        "status": 200,
+        "path": "/reception-admin.html"
+      },
+      {
+        "module": "agents",
+        "status": 200,
+        "path": "/agents.html"
+      },
+      {
+        "module": "agent-tasks",
+        "status": 200,
+        "path": "/agent-tasks.html"
+      },
+      {
+        "module": "admin",
+        "status": 200,
+        "path": "/admin.html"
+      },
+      {
+        "module": "profile",
+        "status": 200,
+        "path": "/profile.html"
+      },
+      {
+        "module": "social",
+        "status": 200,
+        "path": "/social.html"
+      },
+      {
+        "module": "history",
+        "status": 200,
+        "path": "/history.html"
+      },
+      {
+        "module": "rewards",
+        "status": 200,
+        "path": "/rewards.html"
+      },
+      {
+        "module": "annual",
+        "status": 200,
+        "path": "/annual.html"
+      },
+      {
+        "module": "inbox",
+        "status": 200,
+        "path": "/inbox.html"
+      },
+      {
+        "module": "jobs",
+        "status": 200,
+        "path": "/jobs.html"
+      }
+    ]
+  }
+}
